@@ -30,7 +30,7 @@
     "@rollup/plugin-terser": "^1.0.0",
     "@rollup/plugin-typescript": "^12.1.1",
     "@types/node": "^26.0.1",
-    "rollup": "^4.22.4"
+    "rollup": "^5.0.4"
   },
   "keywords": [
     "struct",
